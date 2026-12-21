@@ -42,7 +42,7 @@ runs:
       uses: actions/cache@v6
       with:
         path: ${{ github.workspace }}/theos
-        key: theos-${{ steps.resolve.outputs.sha }}-sdk${{ inputs.sdk_version }}
+        key: theos-${{ steps.resolve.outputs.sha }}-sdk${{ inputs.sdk_version }}-v2
 
     - name: Clone Theos
       if: steps.cache.outputs.cache-hit != 'true'
