@@ -126,13 +126,14 @@ concurrency:
 jobs:
   build:
     name: Build YouTubePlus (YTLite) IPA
-    runs-on: macos-26-intel
+    runs-on: macos-15-intel
     timeout-minutes: 120
     permissions:
       contents: write
     env:
       HOMEBREW_NO_ENV_HINTS: 1
-      SDK_VERSION: '26.5'
+      DEVELOPER_DIR: /Applications/Xcode_26.3.app/Contents/Developer
+      SDK_VERSION: '26.2'
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v7
